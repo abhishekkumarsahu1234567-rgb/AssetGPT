@@ -1,0 +1,6 @@
+{
+  "name": "AssetGPT",
+  "description": "AI-Powered Industrial Knowledge Intelligence Platform for manuals, SOPs, maintenance reports, and Q&A.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
